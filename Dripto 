@@ -1,0 +1,56 @@
+html>
+<head>
+    <title>Sadman Taseen Dripto</title>
+</head>
+<body bgcolor="lightyellow">
+
+    <center>
+        <h1><font color="darkblue">Welcome to My Personal Website</font></h1>
+        <h3><i>A little introduction about me</i></h3>
+    </center>
+
+    <hr>
+
+    <h2><u>Personal Information</u></h2>
+    <p><b>Name:</b> Sadman Taseen Dripto</p>
+    <p><b>Date of Birth:</b> 12th February 2010</p>
+    <p><b>Age:</b> 16</p>
+    <p><b>Roll:</b> 432</p>
+    <p><b>Form:</b> Shimul</p>
+    <p><b>Academic Group:</b> Commerce</p>
+
+    <hr>
+
+    <h2><u>About Me</u></h2>
+    <p>Hello! My name is <b>Sadman Taseen Dripto</b>. I am a student.
+    I enjoy learning about technology, computers and creative ideas.
+    Welcome to my personal webpage.</p>
+
+    <hr>
+
+    <h2><u>My Hobbies</u></h2>
+    <ul>
+        <li>Gaming</li>
+        <li>Watching Anime</li>
+        <li>Listening to Music</li>
+    </ul>
+
+    <hr>
+
+    <h2><u>My Interests</u></h2>
+    <ul>
+        <li>Technology</li>
+        <li>Computers</li>
+        <li>Creativity</li>
+        <li>Traveling</li>
+    </ul>
+
+    <hr>
+
+    <center>
+        <p><i>Thank you for visiting my website!</i></p>
+        <p>Created as an ICT assignment.</p>
+    </center>
+
+</body>
+</html>
